@@ -1,0 +1,39 @@
+{
+  "api_keys": {
+    "gemini_api_key": "your_gemini_api_key_here",
+    "linkedin_access_token": "your_linkedin_access_token_here",
+    "linkedin_user_id": "your_linkedin_user_id_here",
+    "reddit_client_id": "your_reddit_client_id_here",
+    "reddit_client_secret": "your_reddit_client_secret_here",
+    "newsapi_key": "your_newsapi_key_here"
+  },
+  "content_sources": {
+    "reddit_subreddits": [
+      "artificial",
+      "MachineLearning",
+      "ChatGPT",
+      "OpenAI",
+      "Futurology",
+      "singularity"
+    ],
+    "rss_feeds": [
+      "https://techcrunch.com/category/artificial-intelligence/feed/",
+      "https://venturebeat.com/ai/feed/",
+      "https://www.technologyreview.com/feed/"
+    ]
+  },
+  "scheduling": {
+    "fetch_time": "09:00",
+    "post_time": "11:00",
+    "tracking_interval_hours": 6
+  },
+  "scoring": {
+    "min_score_threshold": 7.0,
+    "max_articles_to_analyze": 50
+  },
+  "flask": {
+    "host": "0.0.0.0",
+    "port": 5000,
+    "debug": false
+  }
+}
